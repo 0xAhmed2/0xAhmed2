@@ -327,16 +327,6 @@ Specialized Programs & Badges:
     Skills: "Django, REST Framework, MySQL, API Optimization"
 ```
 
----
-
-### 📊 GitHub Activity & Statistics Dashboard
-
-<!-- GitHub Activity & Statistics Dashboard -->
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=Ahmed19765&locale=en&mode=daily&theme=dracula&hide_border=false&border_radius=5" height="150" alt="streak graph" />
-</div>
-
 
 ---
 
